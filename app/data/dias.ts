@@ -31,11 +31,6 @@ export interface Dia {
   movil: [number, number];
   /** Tamaño en escritorio (6 columnas): [ancho, alto] */
   web: [number, number];
-  /**
-   * Imagen opcional que se muestra al abrir el día.
-   * Coloca el archivo en /public/dias/ y escribe aquí la ruta, ej: "/dias/dia-01.jpg"
-   */
-  imagen?: string;
 }
 
 export const DIAS: Dia[] = [

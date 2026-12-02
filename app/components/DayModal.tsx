@@ -52,10 +52,7 @@ export function DayModal({ dia, onClose }: { dia: Dia; onClose: () => void }) {
         </button>
 
         <div className="modal-media">
-          {dia.imagen ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={dia.imagen} alt={dia.titulo} />
-          ) : dia.icono ? (
+          {dia.icono ? (
             <Icon name={dia.icono} className="modal-icono" />
           ) : (
             <span className="modal-numero-grande">{dia.dia}</span>
